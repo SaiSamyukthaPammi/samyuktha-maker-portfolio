@@ -10590,3 +10590,92 @@ main section[id] {
         min-height: 155px;
     }
 }
+
+/* Larger IRI logo */
+.achievement-image .iri-logo {
+    width: 95%;
+    height: 95%;
+    max-width: none;
+    max-height: none;
+    object-fit: contain;
+}
+
+
+/* Canadian Senior Mathematics Contest image */
+.achievement-image .csmc-logo {
+    width: 95%;
+    height: 95%;
+    max-width: none;
+    max-height: none;
+    object-fit: contain;
+}
+
+/* UKMT image */
+.achievement-image .ukmt-logo {
+    width: 95%;
+    height: 95%;
+    max-width: none;
+    max-height: none;
+    object-fit: contain;
+}
+
+/* Rathbone Society image */
+.achievement-image .rathbone-logo {
+    width: 95%;
+    height: 95%;
+    max-width: none;
+    max-height: none;
+    object-fit: contain;
+}
+
+/* Rathbone Society image */
+.achievement-image .rathbone-logo {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    object-fit: contain;
+}
+
+
+/* =========================================
+   IT GIRLS BUTTONS - SAME SIZE AS F1
+========================================= */
+
+.project-panel[data-project-panel="itgirls"] .project-resource-links {
+    margin-top: 38px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+}
+
+.project-panel[data-project-panel="itgirls"] .project-resource-links .publication-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+
+    width: auto;
+    height: auto;
+    min-width: 175px;
+    min-height: 0;
+    max-width: 100%;
+
+    margin: 0;
+    padding: 12px 15px;
+
+    font-family: inherit;
+    font-size: 0.76rem;
+    font-weight: 600;
+    line-height: normal;
+
+    flex: 0 0 auto;
+    box-sizing: border-box;
+    white-space: normal;
+}
+
+/* Demonstration video button */
+.project-panel[data-project-panel="itgirls"] .itgirls-demo-button {
+    cursor: pointer;
+}

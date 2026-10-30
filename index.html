@@ -2343,6 +2343,7 @@ data-project-panel="itgirls"
 </div>
 
 
+
 <!-- PROJECT DETAILS -->
 <div class="project-detail">
 
@@ -2420,8 +2421,11 @@ data-project-panel="itgirls"
         <span>Project Management</span>
         <span>Leadership</span>
     </div>
+    
+<!-- IT GIRLS PROJECT LINKS -->
+<div class="project-resource-links">
 
-    <!-- DEMONSTRATION VIDEO BUTTON -->
+    <!-- Demonstration Video -->
     <button
         type="button"
         class="publication-button itgirls-demo-button"
@@ -2431,12 +2435,77 @@ data-project-panel="itgirls"
         <span aria-hidden="true">↗</span>
     </button>
 
-    <!--
-    IT GIRLS YOUTUBE PROJECT VIDEO BUTTON
-    WILL BE ADDED HERE ONCE WE HAVE THE YOUTUBE URL.
-    -->
+    <!-- Project Overview -->
+    <a
+        class="publication-button"
+        href="https://drive.google.com/open?id=1FX_viWR2m6q4ie5T8kBYJJAnUryE33EP"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        <span>View Project Overview</span>
+        <span aria-hidden="true">↗</span>
+    </a>
+
+    <!-- Technical Documentation -->
+    <a
+        class="publication-button"
+        href="https://drive.google.com/open?id=1m_S3S8IwwQo9R1AAoqsdpi7HS6nryyqy"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        <span>View Technical Documentation</span>
+        <span aria-hidden="true">↗</span>
+    </a>
+
+    <!-- Ethics and Responsibility Report -->
+    <a
+        class="publication-button"
+        href="https://drive.google.com/open?id=1xQVWesfmQ96qu6xaS-eX2WoFv-C760hQ"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        <span>View Ethics &amp; Responsibility Report</span>
+        <span aria-hidden="true">↗</span>
+    </a>
+
+    <!-- Impact Assessment -->
+    <a
+        class="publication-button"
+        href="https://drive.google.com/open?id=1ec50nHWcM4Fs7507JTKMZPlocWq0P7FO"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        <span>View Impact Assessment</span>
+        <span aria-hidden="true">↗</span>
+    </a>
+
+    <!-- User Feedback and Testing -->
+    <a
+        class="publication-button"
+        href="https://drive.google.com/open?id=1DDYDVsNtOLSQEonfu9TeGAvGeXW2Dwfb"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        <span>View User Feedback &amp; Testing</span>
+        <span aria-hidden="true">↗</span>
+    </a>
+
+    <!-- Final Presentation -->
+    <a
+        class="publication-button"
+        href="https://drive.google.com/open?id=1_v-v5vsvvOA1yFoylBTF-MCINogpPm_m"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        <span>View Final Presentation</span>
+        <span aria-hidden="true">↗</span>
+    </a>
 
 </div>
+
+
+</div>
+
 
 </article>
 
@@ -4053,9 +4122,40 @@ data-project-panel="itgirls"
               <p class="leadership-summary">Chosen from approximately 2,000 students for an AI round table.</p>
               <span class="leadership-view-more" aria-hidden="true">View More ↗</span>
               <template class="leadership-detail">
-                <p>Selected from Repton Dubai’s student community of approximately 2,000 to represent student perspectives in a Cognita round-table discussion on AI and the future of education. Discussed opportunities, challenges and responsible integration of AI in learning with educational leaders.</p>
-                <a class="publication-button leadership-watch-button" href="https://www.youtube.com/watch?feature=shared&amp;v=GEHEZNo3INg" target="_blank" rel="noopener noreferrer"><span>Watch Video</span><span aria-hidden="true">↗</span></a>
-              </template>
+
+                <div class="leadership-detail-layout">
+            
+                    <div class="leadership-detail-text">
+                        <p>
+                            Selected from Repton Dubai’s student community of
+                            approximately 2,000 to represent student perspectives
+                            in a Cognita round-table discussion on AI and the
+                            future of education. Discussed opportunities,
+                            challenges and responsible integration of AI in
+                            learning with educational leaders.
+                        </p>
+            
+                        <a
+                            class="publication-button leadership-watch-button"
+                            href="https://www.youtube.com/watch?feature=shared&amp;v=GEHEZNo3INg"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            <span>Watch Video</span>
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+            
+                    <img
+                        class="leadership-detail-image"
+                        src="assets/images/leadership/cognita-ai-roundtable.png"
+                        alt="Samyuktha at the Cognita AI and Education Round Table"
+                        loading="lazy"
+                    >
+            
+                </div>
+            
+            </template>
             </article>
             <article class="leadership-card reveal" tabindex="0" role="button" aria-haspopup="dialog">
               <span class="card-number">05</span>
@@ -4577,11 +4677,12 @@ aria-haspopup="dialog"
 <article class="achievement-evidence-row reveal">
 
     <div class="achievement-image">
-
-        <div class="achievement-placeholder">
-            <span>World TOP 10</span>
-        </div>
-
+        <img
+            src="assets/images/achievements/IRI.png"
+            alt="IRI Research Pitch Competition"
+            class="achievement-logo iri-logo"
+            loading="lazy"
+        >
     </div>
 
     <div class="achievement-content">
@@ -4618,21 +4719,12 @@ aria-haspopup="dialog"
 
 
                     <div class="achievement-image">
-
-
-
-                        <div class="achievement-placeholder">
-
-
-
-                            <span>CSMC</span>
-
-
-
-                        </div>
-
-
-
+                        <img
+                            src="assets/images/achievements/CSMC.png"
+                            alt="Canadian Senior Mathematics Contest"
+                            class="achievement-logo csmc-logo"
+                            loading="lazy"
+                        >
                     </div>
 
 
@@ -4686,6 +4778,15 @@ aria-haspopup="dialog"
 
 
                         </p>
+                        <a
+    class="achievement-certificate-link"
+    href="assets/images/achievements/CSMC.png"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+    <span>View Certificate</span>
+    <span>↗</span>
+</a>
 
 
 
@@ -4709,14 +4810,13 @@ aria-haspopup="dialog"
 
 
 
-                        <div class="achievement-placeholder">
-
-
-
-                            <span>UKMT</span>
-
-
-
+                        <div class="achievement-image">
+                            <img
+                                src="assets/images/achievements/UKMT.png"
+                                alt="UKMT Maclaurin Mathematical Olympiad"
+                                class="achievement-logo ukmt-logo"
+                                loading="lazy"
+                            >
                         </div>
 
 
@@ -5011,25 +5111,12 @@ aria-haspopup="dialog"
 
                 <article class="achievement-evidence-row reveal">
 
-
-
                     <div class="achievement-image">
-
-
-
                         <div class="achievement-placeholder">
-
-
-
                             <span>TOP 5%</span>
-
-
-
                         </div>
-
-
-
                     </div>
+
 
 
 
@@ -5098,21 +5185,12 @@ aria-haspopup="dialog"
 
 
                     <div class="achievement-image">
-
-
-
-                        <div class="achievement-placeholder">
-
-
-
-                            <span>#1</span>
-
-
-
-                        </div>
-
-
-
+                        <img
+                            src="assets/images/achievements/rathbone.png"
+                            alt="Rathbone Society"
+                            class="achievement-logo rathbone-logo"
+                            loading="lazy"
+                        >
                     </div>
 
 
