@@ -10679,3 +10679,29 @@ main section[id] {
 .project-panel[data-project-panel="itgirls"] .itgirls-demo-button {
     cursor: pointer;
 }
+
+
+
+/* EV RESEARCH - EQUAL BUTTON SIZES */
+.ev-research-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.ev-research-links .publication-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 190px;
+    min-width: 190px;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 12px 15px;
+}
+
+.ev-research-links .github-placeholder {
+    cursor: default;
+}
+
